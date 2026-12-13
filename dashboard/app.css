@@ -1,0 +1,62 @@
+/* UNISSUED — a pricing terminal for tokens that do not exist yet.
+   Ink navy, signal amber, tabular numbers, heat bars instead of charts. */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #070d18; color: #e8eef7; font-family: 'Segoe UI', system-ui, sans-serif; }
+header { display: flex; align-items: baseline; gap: 26px; padding: 26px 40px 10px; }
+.brand { font-size: 54px; font-weight: 800; letter-spacing: 3px; color: #f5f8ff; }
+.brand span { color: #ffb02e; }
+.tag { font-size: 19px; color: #9db4d0; font-style: italic; }
+nav { margin-left: auto; display: flex; gap: 10px; }
+nav a { color: #cfe0f5; text-decoration: none; font-size: 17px; padding: 8px 18px;
+  border: 1px solid #2b4066; border-radius: 999px; }
+nav a.active { background: #ffb02e; color: #1a1206; border-color: #ffb02e; font-weight: 700; }
+#stats { display: flex; gap: 16px; padding: 14px 40px; }
+.stat { flex: 1; background: linear-gradient(160deg, #101e36, #0b1628); border: 1px solid #233a63;
+  border-radius: 16px; padding: 16px 20px; }
+.stat .v { font-size: 34px; font-weight: 800; color: #ffd27a; font-variant-numeric: tabular-nums; }
+.stat .k { font-size: 14px; letter-spacing: 1.6px; color: #8fa8c8; text-transform: uppercase; margin-top: 3px; }
+#controls { display: flex; gap: 12px; align-items: center; padding: 6px 40px 16px; }
+#controls input[type=search], #controls select { background: #0d1930; color: #e8eef7;
+  border: 1px solid #2b4066; border-radius: 10px; padding: 10px 14px; font-size: 16px; }
+#controls input[type=search] { width: 280px; }
+.check { font-size: 15.5px; color: #b9cde8; display: flex; gap: 8px; align-items: center; }
+#view { padding: 0 40px 30px; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th { text-align: left; font-size: 13.5px; letter-spacing: 1.6px; color: #8fa8c8;
+  text-transform: uppercase; padding: 10px 12px; border-bottom: 2px solid #233a63; }
+td { padding: 11px 12px; border-bottom: 1px solid #16263f; font-size: 17px; vertical-align: middle; }
+tr.row { cursor: pointer; } tr.row:hover { background: #0e1d38; }
+.rank { font-size: 22px; font-weight: 800; color: #ffb02e; width: 56px; }
+.pname { font-weight: 700; font-size: 18.5px; }
+.pcat { color: #8fa8c8; font-size: 14.5px; }
+.val { font-weight: 800; color: #ffd27a; font-size: 19px; white-space: nowrap; }
+.heat { height: 9px; border-radius: 99px; background: #16263f; margin-top: 5px; width: 230px; }
+.heat i { display: block; height: 100%; border-radius: 99px;
+  background: linear-gradient(90deg, #ff7847, #ffb02e, #ffe27a); }
+.up { color: #5ee08a; } .down { color: #ff7a6b; }
+.badge { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 13px;
+  border: 1px solid #2b4066; color: #b9cde8; margin-right: 5px; }
+.badge.watch { border-color: #ffb02e; color: #ffd27a; }
+.badge.high { border-color: #2e7d4f; color: #7fe6a8; }
+.badge.low { border-color: #7d3a2e; color: #ffab9a; }
+.detail { display: grid; grid-template-columns: 1.15fr 1fr; gap: 22px; }
+.panel { background: linear-gradient(165deg, #101e36, #0a1526); border: 1px solid #233a63;
+  border-radius: 18px; padding: 26px 30px; }
+.panel h2 { font-size: 38px; margin-bottom: 4px; }
+.panel h3 { font-size: 15px; letter-spacing: 2px; color: #ffb02e; text-transform: uppercase; margin: 20px 0 10px; }
+.big-val { font-size: 58px; font-weight: 800; color: #ffd27a; font-variant-numeric: tabular-nums; }
+.thesis { font-size: 18px; line-height: 1.55; color: #d7e5f7; }
+.factor { display: flex; justify-content: space-between; padding: 9px 0;
+  border-bottom: 1px dashed #233a63; font-size: 17px; }
+.factor b { color: #ffd27a; font-variant-numeric: tabular-nums; }
+ol.steps { margin-left: 22px; } ol.steps li { font-size: 17px; line-height: 1.5; margin-bottom: 12px; color: #e2ecfa; }
+.farm-card { background: linear-gradient(165deg, #101e36, #0a1526); border: 1px solid #233a63;
+  border-radius: 16px; padding: 20px 24px; margin-bottom: 16px; }
+.farm-card h3 { font-size: 23px; } .farm-card h3 span { color: #ffd27a; }
+.method { max-width: 980px; font-size: 18.5px; line-height: 1.65; color: #d7e5f7; }
+.method h2 { font-size: 40px; color: #f5f8ff; margin-bottom: 14px; }
+.method code { background: #0d1930; border: 1px solid #2b4066; border-radius: 8px;
+  padding: 2px 9px; color: #ffd27a; font-size: 17px; }
+.method p { margin-bottom: 16px; }
+#foot { padding: 8px 40px 30px; color: #6d87ab; font-size: 14.5px; }
+.back { color: #ffb02e; text-decoration: none; font-size: 16.5px; }
